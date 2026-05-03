@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.Ipwidget" parent="Theme.MaterialComponents.Light" />
+</resources>
