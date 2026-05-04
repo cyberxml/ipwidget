@@ -3,7 +3,7 @@
 
 Download the apk from the Releases
 
-`adb install org.cyberxml.ipwidget.<tag>.apk
+`adb install org.cyberxml.ipwidget.<tag>.apk`
 
 ## Configure
 
@@ -30,6 +30,11 @@ The widget display will adjust slightly based on the number of network interface
 You can refresh the widget by tapping either on the `Refresh` button or the main panel where the IP addresses are displayed
 
 You can open a detailed network page by tapping on the title of the widget `IP Widget`
+
+## Screenshots
+
+![ipwidget display](img/ipwidget.png)
+![ipdashboard display](img/ipdashboard.png)
 
 ## Notes
 
