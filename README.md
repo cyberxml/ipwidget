@@ -33,8 +33,8 @@ You can open a detailed network page by tapping on the title of the widget `IP W
 
 ## Screenshots
 
-![ipwidget display](img/ipwidget.png)
-![ipdashboard display](img/ipdashboard.png)
+![ipwidget display](img/ipwidget.jpg)
+![ipdashboard display](img/ipdashboard.jpg)
 
 ## Notes
 
